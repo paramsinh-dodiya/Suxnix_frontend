@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* BACKGROUND IMG FOR FEATURE SECTION  */
+/* .feature-section{
+    background-image: url('../img/features_bg_8c0db956-8dd7-4361-930d-ee274ba05131.jpg');
+} */
+
+/* BACKGROUND IMG FOR TESTIMONIALS SECTION  */
+.testimonial-area{
+    background-image: url('../img/testimonial_bg.jpg');
+}
+
+/* BACKGROUND IMG FOR VIDEO SECTION  */
+.video-section{
+    background-image: url('../img/video_bg_8112a5ce-2dd0-45f9-ac62-fd4d1b132944.jpg');
+}
