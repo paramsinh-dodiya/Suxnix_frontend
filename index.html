@@ -1,0 +1,2822 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Title  -->
+    <title>Suxnix dev ...</title>
+    <!-- Connection paths -->
+    <link href="./dist/output.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./src/input.css" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./img/favicon.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <!-- Font & icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css"
+    />
+  </head>
+
+  <body class="h-full m-0 p-0">
+    <!-- NAVBAR STARTS HERE -->
+
+    <header
+      id="main-header"
+      class="relative top-0 left-0 w-full z-50 bg-white py-4 transition-all duration-500"
+    >
+      <!-- MAIN CONTAINERS -->
+      <div class="container px-8 py-2">
+        <div class="flex items-center justify-between gap-7">
+          <!-- IMG CONTAINER -->
+          <div class="shrink-0">
+            <a href="#">
+              <img
+                id="header-logo"
+                src="./img/logo.png"
+                alt="suxnix"
+                class="max-w-[140px] transition-all duration-500"
+              />
+            </a>
+          </div>
+
+          <!-- NAVBAR LISTS -->
+          <nav class="hidden xl:block">
+            <ul
+              class="flex items-center font-semibold text-[rgb(119,119,119)] text-[16px] tracking-tight gap-4"
+            >
+              <li class="group relative">
+                <a href="#" class="px-5 py-7.5 flex items-center gap-2">
+                  Home <i class="fas fa-angle-down text-[10px]"></i>
+                </a>
+                <ul
+                  class="absolute left-0 top-full hidden w-48 bg-white border-2 rounded-sm border-slate-100 shadow-xl group-hover:block z-50 py-2"
+                >
+                  <li>
+                    <a
+                      href="#"
+                      class="block px-6 py-2 text-[16px] text-gray-700 hover:text-[#f5a032] hover:bg-gray-100"
+                      >Home One</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="block px-6 py-2 text-[16px] text-gray-700 hover:text-[#f5a032] hover:bg-gray-100"
+                      >Home Two</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="block px-6 py-2 text-[16px] text-gray-700 hover:text-[#f5a032] hover:bg-gray-100"
+                      >Home Three</a
+                    >
+                  </li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="#features" class="px-5 py-7.5">Features</a>
+              </li>
+              <li>
+                <a href="#product" class="px-5 py-7.5">Product</a>
+              </li>
+              <li>
+                <a href="#ingredient" class="px-5 py-7.5">Ingredient</a>
+              </li>
+              <li>
+                <a href="#pricing" class="px-5 py-7.5">Pricing</a>
+              </li>
+
+              <li class="group relative">
+                <a href="#" class="px-5 py-7.5 flex items-center gap-2">
+                  Shop <i class="fas fa-angle-down text-[10px]"></i>
+                </a>
+                <ul
+                  class="absolute left-0 top-full hidden w-48 bg-white border-2 rounded-sm border-slate-100 shadow-xl group-hover:block z-50 py-2"
+                >
+                  <li>
+                    <a
+                      href="/collections/all"
+                      class="block px-6 py-2 text-[16px] text-gray-700 hover:text-[#f5a032] hover:bg-gray-100"
+                      >Our Shop</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/products/details"
+                      class="block px-6 py-2 text-[16px] text-gray-700 hover:text-[#f5a032] hover:bg-gray-100"
+                      >Shop Details</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/cart"
+                      class="block px-6 py-2 text-[16px] text-gray-700 hover:text-[#f5a032] hover:bg-gray-100"
+                      >Cart Page</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/account/login"
+                      class="block px-6 py-2 text-[16px] text-gray-700 hover:text-[#f5a032] hover:bg-gray-100"
+                      >Login Page</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="/account/register"
+                      class="block px-6 py-2 text-[16px] text-gray-700 hover:text-[#f5a032] hover:bg-gray-100"
+                      >Register</a
+                    >
+                  </li>
+                </ul>
+              </li>
+
+              <li class="group relative">
+                <a href="#" class="px-5 py-7.5 flex items-center gap-2">
+                  News <i class="fas fa-angle-down text-[10px]"></i>
+                </a>
+                <ul
+                  class="absolute left-0 top-full hidden w-48 bg-white border-2 border-slate-100 shadow-xl group-hover:block z-100bg-gray-100 py-2"
+                >
+                  <li>
+                    <a
+                      href="#"
+                      class="block px-6 py-2 text-[16px] text-gray-700 hover:text-[#f5a032] hover:bg-gray-100"
+                      >Our Blog</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="block px-6 py-2 text-[16px] text-gray-700 hover:text-[#f5a032] hover:bg-gray-100"
+                      >Blog Details</a
+                    >
+                  </li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="/pages/contact" class="px-5 py-7.5">Contacts</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- BUTTONS  -->
+
+          <div class="flex items-center gap-5 md:gap-5">
+            <div class="hidden sm:flex relative cursor-pointer group p-2">
+              <i
+                class="fi fi-rr-shopping-cart text-2xl text-gray-800 group-hover:text-green-600 transition"
+              ></i>
+
+              <span
+                class="absolute right-0 top-0 flex h-5 w-5 items-center justify-center rounded-full bg-orange-400 text-[12px] font-bold text-white shadow-xl"
+              >
+                0
+              </span>
+
+              <div
+                class="hidden group-hover:block absolute right-0 top-full w-72 bg-white shadow-2xl border border-gray-100 z-[100] mt-2 p-6 transition-all"
+              >
+                <p class="text-yellow-500 font-medium text-sm mb-4">
+                  Your cart is empty
+                </p>
+
+                <div class="border-t border-gray-100 pt-4 mb-6">
+                  <div
+                    class="flex justify-between items-center text-gray-700 font-bold text-sm"
+                  >
+                    <span>Subtotal:</span>
+                    <span>Tk 0.00</span>
+                  </div>
+                </div>
+
+                <div class="space-y-3">
+                  <a
+                    href="#"
+                    class="block w-full bg-[#222222] text-white text-center py-3 text-xs font-bold uppercase tracking-widest hover:bg-gray-800 transition"
+                  >
+                    View Cart
+                  </a>
+                  <a
+                    href="#"
+                    class="block w-full bg-[#0d9b4d] text-white text-center py-3 text-xs font-bold uppercase tracking-widest hover:bg-green-700 transition"
+                  >
+                    Checkout
+                  </a>
+                </div>
+
+                <div
+                  class="absolute -top-2 right-4 w-4 h-4 bg-white rotate-45 border-l border-t border-gray-100"
+                ></div>
+              </div>
+            </div>
+
+            <button
+              id="searchOpen"
+              class="hidden sm:block text-2xl text-gray-800 hover:text-green-600 transition p-2"
+            >
+              <i class="fi fi-rr-search"></i>
+            </button>
+
+            <button
+              id="open-drawer"
+              class="flex h-12 w-12 items-center justify-center rounded-full bg-[#28a745] text-white transition-all p-3"
+            >
+              <i class="fi fi-rr-apps text-lg"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- NAVBAR ENDS HERE -->
+
+    <!-- ############################################################################# -->
+
+    <!-- SLIDE DRAWER OF NAVBAR -->
+
+    <div
+      id="side-drawer"
+      class="fixed inset-0 z-[100] invisible transition-all duration-300"
+    >
+      <div
+        id="drawer-overlay"
+        class="absolute inset-0 bg-black/50 opacity-0 transition-opacity duration-300"
+      ></div>
+
+      <div
+        id="drawer-content"
+        class="absolute right-0 top-0 h-full w-full max-w-md bg-white shadow-2xl translate-x-full transition-transform duration-300 flex flex-col"
+      >
+        <button
+          id="close-drawer"
+          class="absolute top-5 right-5 w-10 h-10 flex items-center justify-center rounded-full bg-green-100 text-gray-800 hover:bg-green-600 hover:text-white transition z-10"
+        >
+          <i class="fi fi-rr-cross-small"></i>
+        </button>
+
+        <div class="hidden lg:flex flex-col justify-between h-full p-10">
+          <div class="mt-10">
+            <h2 class="text-4xl font-bold leading-tight uppercase mb-6">
+              Getting all of the
+              <span class="text-green-600">nutrients</span> you need simply
+              cannot be done without supplements.
+            </h2>
+            <p class="text-gray-500 italic">
+              Nam libero tempore, cum soluta nobis eligendi cumque quod placeat
+              facere possimus assumenda omnis dolor repellendu sautem temporibus
+              officiis.
+            </p>
+          </div>
+
+          <div class="space-y-6">
+            <div class="text-2xl font-bold">
+              <p>+1 599 162 4545</p>
+              <p class="uppercase">info@example.com</p>
+            </div>
+            <p class="text-gray-400">
+              5689 Lotaso Terrace, Culver City, CA, United States
+            </p>
+
+            <div class="flex gap-3">
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-gray-700 hover:bg-green-600 hover:text-white transition"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-gray-700 hover:bg-green-600 hover:text-white transition"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-gray-700 hover:bg-green-600 hover:text-white transition"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-gray-700 hover:bg-green-600 hover:text-white transition"
+                ><i class="fab fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-5 border-b border-gray-100">
+          <img
+            src="./img/logo.png"
+            alt="logo"
+            class="max-w-[120px]"
+          />
+        </div>
+
+        <nav class="flex-grow overflow-y-auto">
+          <ul class="text-gray-800 font-semibold">
+            <li class="border-b border-gray-50">
+              <div
+                class="flex items-center justify-between px-6 py-4 cursor-pointer mobile-toggle"
+              >
+                <a href="javascript:void(0)">Home</a>
+                <span
+                  class="bg-gray-100 p-1 rounded-sm transition-transform duration-300 arrow-icon"
+                >
+                  <i class="fas fa-angle-down text-[10px]"></i>
+                </span>
+              </div>
+              <ul class="mobile-submenu hidden bg-gray-50 font-medium">
+                <li>
+                  <a
+                    href="#"
+                    class="block px-10 py-3 border-b border-white text-gray-600 hover:text-green-600"
+                    >Home One</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="block px-10 py-3 border-b border-white text-gray-600 hover:text-green-600"
+                    >Home Two</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="block px-10 py-3 text-gray-600 hover:text-green-600"
+                    >Home Three</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li class="border-b border-gray-50 px-6 py-4">
+              <a href="#features">Features</a>
+            </li>
+            <li class="border-b border-gray-50 px-6 py-4">
+              <a href="#product">Product</a>
+            </li>
+            <li class="border-b border-gray-50 px-6 py-4">
+              <a href="#ingredient">Ingredient</a>
+            </li>
+            <li class="border-b border-gray-50 px-6 py-4">
+              <a href="#pricing">Pricing</a>
+            </li>
+
+            <li class="border-b border-gray-50">
+              <div
+                class="flex items-center justify-between px-6 py-4 cursor-pointer mobile-toggle"
+              >
+                <a href="javascript:void(0)">Shop</a>
+                <span
+                  class="bg-gray-100 p-1 rounded-sm transition-transform duration-300 arrow-icon"
+                >
+                  <i class="fas fa-angle-down text-[10px]"></i>
+                </span>
+              </div>
+              <ul class="mobile-submenu hidden bg-gray-50 font-medium">
+                <li>
+                  <a
+                    href="/collections/all"
+                    class="block px-10 py-3 border-b border-white text-gray-600"
+                    >Our Shop</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/products/details"
+                    class="block px-10 py-3 border-b border-white text-gray-600"
+                    >Shop Details</a
+                  >
+                </li>
+                <li>
+                  <a href="/cart" class="block px-10 py-3 text-gray-600"
+                    >Cart Page</a
+                  >
+                </li>
+                <li>
+                  <a href="/login" class="block px-10 py-3 text-gray-600"
+                    >Login Page</a
+                  >
+                </li>
+                <li>
+                  <a href="/register" class="block px-10 py-3 text-gray-600"
+                    >Register Page</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li class="border-b border-gray-50">
+              <div
+                class="flex items-center justify-between px-6 py-4 cursor-pointer mobile-toggle"
+              >
+                <a href="javascript:void(0)">News</a>
+                <span
+                  class="bg-gray-100 p-1 rounded-sm transition-transform duration-300 arrow-icon"
+                >
+                  <i class="fas fa-angle-down text-[10px]"></i>
+                </span>
+              </div>
+              <ul class="mobile-submenu hidden bg-gray-50 font-medium">
+                <li>
+                  <a
+                    href="/collections/all"
+                    class="block px-10 py-3 border-b border-white text-gray-600"
+                    >Our Blog</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/products/details"
+                    class="block px-10 py-3 border-b border-white text-gray-600"
+                    >Blog Details</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li class="border-b border-gray-50 px-6 py-4">
+              <a href="/pages/contact">Contacts</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="p-6 flex flex-wrap gap-2 border-t border-gray-100">
+          <a
+            href="#"
+            class="w-10 h-10 border border-gray-100 flex items-center justify-center text-gray-500 hover:bg-green-600 hover:text-white transition"
+            ><i class="fab fa-facebook-f text-sm"></i
+          ></a>
+          <a
+            href="#"
+            class="w-10 h-10 border border-gray-100 flex items-center justify-center text-gray-500 hover:bg-green-600 hover:text-white transition"
+            ><i class="fab fa-twitter text-sm"></i
+          ></a>
+          <a
+            href="#"
+            class="w-10 h-10 border border-gray-100 flex items-center justify-center text-gray-500 hover:bg-green-600 hover:text-white transition"
+            ><i class="fab fa-instagram text-sm"></i
+          ></a>
+          <a
+            href="#"
+            class="w-10 h-10 border border-gray-100 flex items-center justify-center text-gray-500 hover:bg-green-600 hover:text-white transition"
+            ><i class="fab fa-youtube text-sm"></i
+          ></a>
+          <a
+            href="#"
+            class="w-10 h-10 border border-gray-100 flex items-center justify-center text-gray-500 hover:bg-green-600 hover:text-white transition"
+            ><i class="fab fa-vimeo-v text-sm"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- NAVBAR SEARCH CONTAINER  -->
+
+    <div
+      id="searchBarContainer"
+      class="hidden absolute top-0 left-0 w-full bg-white z-50 shadow-sm border-b border-gray-100 py-6 transition-all duration-300"
+    >
+      <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+        <div class="flex-1 relative">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Enter your keyword..."
+            class="w-full text-xl md:text-2xl text-gray-700 outline-none placeholder:text-gray-400 bg-transparent border-b border-transparent focus:border-green-600 pb-1"
+          />
+        </div>
+
+        <div class="flex items-center gap-6 ml-4">
+          <button
+            class="text-xl text-green-600 hover:scale-110 transition-transform"
+          >
+            <i class="fi fi-rr-search"></i>
+          </button>
+
+          <button
+            id="searchClose"
+            class="text-xl text-gray-400 hover:text-red-500 transition-colors"
+          >
+            <i class="fi fi-rr-cross"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <style>
+      /* Animation for the navbar coming from the top */
+      .sticky-active {
+        position: fixed !important;
+        top: 0;
+        animation: slideDown 0.5s ease forwards;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        padding-top: 0.75rem !important;
+        padding-bottom: 0.75rem !important;
+      }
+
+      @keyframes slideDown {
+        from {
+          transform: translateY(-100%);
+        }
+
+        to {
+          transform: translateY(0);
+        }
+      }
+    </style>
+
+    <!-- ############################################################################# -->
+
+    <!-- HERO SECTION STARTS HERE -->
+    <section class="pt-[40px] md:pt-[40px] pb-3 relative px-4">
+      <div class="text-center pb-6 md:pb-8 lg:pb-12">
+        <p class="text-[#faa432] text-sm md:text-lg font-medium uppercase">
+          .. Increased Energy With SUXNIX ..
+        </p>
+        <h1
+          class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl py-5 text-gray-900 font-bold tracking-wide mt-4 leading-tight"
+        >
+          MIX PROTEIN PROVIDED WAY <br class="hidden sm:block" />
+          TO GROWTH
+        </h1>
+      </div>
+
+      <div class="relative flex flex-col items-center">
+        <div
+          class="relative mb-8 md:mb-12 lg:absolute lg:top-[-20px] lg:mb-0 z-30"
+        >
+          <button
+            class="relative px-10 py-4 rounded-full border-[3px] border-white text-lg font-bold text-white overflow-hidden group bg-[#f5a032] shadow-xl"
+          >
+            <span
+              class="absolute left-0 bottom-0 w-full h-full bg-[#0d9b4d] transform translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-in-out z-0"
+            ></span>
+            <span class="relative z-10">SHOP NOW</span>
+          </button>
+        </div>
+
+        <div
+          class="relative flex justify-center items-center w-full max-w-[500px] lg:max-w-full"
+        >
+          <img
+            src="./img/banner_round_bg_b113813b-23c3-450b-846b-d4d4d9541856.webp"
+            alt="Banner Background"
+            class="hidden lg:block relative object-contain opacity-80 scale-90 lg:scale-100"
+          />
+
+          <div class="relative lg:absolute lg:bottom-0 z-10">
+            <img
+              src="./img/banner_img01_4dfc6924-a7d3-4e69-abc4-4e1199127900.webp"
+              alt="Protein Tub"
+              class="w-[240px] sm:w-[300px] md:w-[380px] lg:w-auto object-contain drop-shadow-2xl"
+            />
+          </div>
+
+          <div class="hidden lg:block absolute bottom-0 left-[2%] z-[-5]">
+            <img src="./img/banner_shape03.png" alt="Shape 3" class="w-50" />
+          </div>
+          <div class="hidden lg:block absolute bottom-0 right-[2%] z-[-5]">
+            <img src="./img/banner_shape04.png" alt="Shape 4" class="w-50" />
+          </div>
+        </div>
+      </div>
+
+      <div class="hidden lg:block absolute top-1/2 -translate-y-1/2 left-0 z-0">
+        <img
+          src="./img/banner_shape01.png"
+          alt="Side Shape 1"
+          class="max-w-[150px] xl:max-w-full"
+        />
+      </div>
+      <div
+        class="hidden lg:block absolute top-1/2 -translate-y-1/2 right-0 z-0"
+      >
+        <img
+          src="./img/banner_shape02.png"
+          alt="Side Shape 2"
+          class="max-w-[150px] xl:max-w-full"
+        />
+      </div>
+    </section>
+
+    <!-- HERO SECTION ENDS HERE -->
+
+    <!-- ############################################################################# -->
+
+    <!-- BRAND SLIDER SECTION STARTS HERE -->
+
+    <section class="bg-white py-20 md:py-25 px-4">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex items-center justify-center mb-8 md:mb-14">
+          <div class="hidden sm:block h-px bg-orange-400 w-10 md:w-20"></div>
+
+          <h2
+            class="mx-4 text-xs md:text-sm font-bold tracking-[0.2em] text-gray-900 uppercase text-center"
+          >
+            Perfect Brand is Featured On
+          </h2>
+
+          <div class="hidden sm:block h-px bg-orange-400 w-10 md:w-20"></div>
+        </div>
+
+        <div
+          id="scroll-container"
+          class="flex items-center gap-12 md:gap-[110px] overflow-x-auto select-none cursor-grab active:cursor-grabbing py-4 [ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden snap-x snap-mandatory"
+        >
+          <img
+            src="./img/brand_05.png"
+            alt="Walmart"
+            class="h-6 md:h-8 flex-shrink-0 pointer-events-none snap-center"
+          />
+          <img
+            src="./img/brand_02.png"
+            alt="Affirm"
+            class="h-6 md:h-8 flex-shrink-0 pointer-events-none snap-center"
+          />
+          <img
+            src="./img/brand_04.png"
+            alt="Qlik"
+            class="h-6 md:h-8 flex-shrink-0 pointer-events-none snap-center"
+          />
+          <img
+            src="./img/brand_03.png"
+            alt="Paysafe"
+            class="h-6 md:h-8 flex-shrink-0 pointer-events-none snap-center"
+          />
+          <img
+            src="./img/brand_01.png"
+            alt="Mollie"
+            class="h-6 md:h-8 flex-shrink-0 pointer-events-none snap-center"
+          />
+          <img
+            src="./img/brand_06.png"
+            alt="Square"
+            class="h-6 md:h-8 flex-shrink-0 pointer-events-none snap-center"
+          />
+          <img
+            src="./img/brand_04.png"
+            alt="Qlik"
+            class="h-6 md:h-8 flex-shrink-0 pointer-events-none snap-center"
+          />
+          <img
+            src="./img/brand_05.png"
+            alt="Walmart"
+            class="h-6 md:h-8 flex-shrink-0 pointer-events-none snap-center"
+          />
+          <img
+            src="./img/brand_04.png"
+            alt="Qlik"
+            class="h-6 md:h-8 flex-shrink-0 pointer-events-none snap-center"
+          />
+          <img
+            src="./img/brand_03.png"
+            alt="Paysafe"
+            class="h-6 md:h-8 flex-shrink-0 pointer-events-none snap-center"
+          />
+          <img
+            src="./img/brand_01.png"
+            alt="Mollie"
+            class="h-6 md:h-8 flex-shrink-0 pointer-events-none snap-center"
+          />
+          <img
+            src="./img/brand_06.png"
+            alt="Square"
+            class="h-6 md:h-8 flex-shrink-0 pointer-events-none snap-center"
+          />
+          <img
+            src="./img/brand_04.png"
+            alt="Qlik"
+            class="h-6 md:h-8 flex-shrink-0 pointer-events-none snap-center"
+          />
+          <img
+            src="./img/brand_05.png"
+            alt="Walmart"
+            class="h-6 md:h-8 flex-shrink-0 pointer-events-none snap-center"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND SLIDER SECTION ENDS HERE -->
+
+    <!-- ############################################################################# -->
+
+    <!-- FEATURES SECTION STARTS HERE -->
+
+    <section class="relative py-25 overflow-visible">
+      <div
+        class="absolute inset-0 z-0 bg-cover bg-center"
+        style="
+          background-image: url(&quot;./img/features_bg_8c0db956-8dd7-4361-930d-ee274ba05131.webp&quot;);
+        "
+      ></div>
+
+      <div
+        class="absolute top-[-47px] left-0 w-full h-12 z-10 bg-repeat-x bg-bottom"
+        style="
+          background-image: url(&quot;./img/features_shape01.png&quot;);
+          background-size: auto 100%;
+        "
+      ></div>
+
+      <div
+        class="absolute bottom-[-47px] left-0 w-full h-12 z-10 bg-repeat-x bg-top"
+        style="
+          background-image: url(&quot;./img/features_shape02.avif&quot;);
+          background-size: auto 100%;
+        "
+      ></div>
+
+      <div
+        class="relative z-20 max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 items-center gap-12"
+      >
+        <div class="flex justify-center order-first lg:order-last">
+          <div class="relative">
+            <img
+              src="./img/features_img_00ec7c4b-95e1-4661-b180-7c2bd4db7ebb.png"
+              alt="Green Powder Product"
+              class="max-w-md w-full drop-shadow-2xl"
+            />
+          </div>
+        </div>
+
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 gap-10 order-last lg:order-first"
+        >
+          <div class="flex flex-col items-center text-center space-y-3 group">
+            <div class="mb-2 text-[#fee434]">
+              <i class="fa-solid fa-apple-whole text-5xl"></i>
+            </div>
+            <h3 class="text-white font-bold text-lg uppercase tracking-wider">
+              Multi Fruits Flavour
+            </h3>
+            <p
+              class="text-green-50 text-sm opacity-90 leading-relaxed max-w-xs"
+            >
+              A thing added to something else in order to complete or enhance
+              it.
+            </p>
+          </div>
+
+          <div class="flex flex-col items-center text-center space-y-3 group">
+            <div class="mb-2 text-[#fee434]">
+              <i class="fa-solid fa-flask-vial text-5xl"></i>
+            </div>
+            <h3 class="text-white font-bold text-lg uppercase tracking-wider">
+              Flower Formula
+            </h3>
+            <p
+              class="text-green-50 text-sm opacity-90 leading-relaxed max-w-xs"
+            >
+              A thing added to something else in order to complete or enhance
+              it.
+            </p>
+          </div>
+
+          <div class="flex flex-col items-center text-center space-y-3 group">
+            <div class="mb-2 text-[#fee434]">
+              <i class="fa-solid fa-weight-hanging text-5xl"></i>
+            </div>
+            <h3 class="text-white font-bold text-lg uppercase tracking-wider">
+              Fishbone Diagram
+            </h3>
+            <p
+              class="text-green-50 text-sm opacity-90 leading-relaxed max-w-xs"
+            >
+              A thing added to something else in order to complete or enhance
+              it.
+            </p>
+          </div>
+
+          <div class="flex flex-col items-center text-center space-y-3 group">
+            <div class="mb-2 text-[#fee434]">
+              <i class="fa-solid fa-dumbbell text-5xl"></i>
+            </div>
+            <h3 class="text-white font-bold text-lg uppercase tracking-wider">
+              100% Fat Blasting
+            </h3>
+            <p
+              class="text-green-50 text-sm opacity-90 leading-relaxed max-w-xs"
+            >
+              A thing added to something else in order to complete or enhance
+              it.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION ENDS HERE -->
+
+    <!-- ############################################################################# -->
+
+    <!-- PRODUCT SECTION STARTS HERE -->
+
+    <section
+      class="bg-white py-16 md:py-25 px-4 font-sans overflow-hidden relative"
+    >
+      <div class="max-w-6xl mx-auto space-y-20 md:space-y-32">
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+          <div
+            class="group relative flex justify-center items-center h-[300px] md:h-[400px] bg-[url('./img/features_product_dots.webp')] bg-center bg-no-repeat overflow-visible"
+          >
+            <img
+              src="./img/features_product_shape01.avif"
+              alt="Green Leaves"
+              class="absolute bottom-10 left-4 md:left-6 bottom-[95px] w-[35%] md:w-[40%] h-auto object-contain z-10 drop-shadow-lg transition-transform duration-700 group-hover:translate-x-4 ease-in-out"
+            />
+
+            <img
+              src="./img/features_product01.webp"
+              alt="Serious Mass"
+              class="relative z-20 w-[35%] md:w-[40%] h-auto drop-shadow-2xl"
+            />
+          </div>
+
+          <div class="space-y-6 text-center md:text-left">
+            <h2
+              class="text-3xl md:text-5xl tracking-tight uppercase leading-tight md:leading-none hover:text-[#f5a032] duration-500 cursor-pointer"
+            >
+              Serious Mass
+            </h2>
+            <div class="space-y-4">
+              <p class="text-gray-800 font-medium">High-strength, 5000IU</p>
+              <p class="text-gray-500 leading-relaxed max-w-md mx-auto md:mx-0">
+                Vitamin D3 supplements are commonly recommended for people at
+                risk for vitamin D deficiency. Low vitamin D levels cause
+                depression, fatigue, and muscle weakness.
+              </p>
+            </div>
+            <div
+              class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-6 md:gap-8 pt-4"
+            >
+              <button
+                class="relative px-8 py-3 md:px-5 md:py-3 rounded-full border-[3px] border-white text-lg font-semibold text-white overflow-hidden group bg-[#0d9b4d] w-full sm:w-auto"
+              >
+                <span
+                  class="absolute left-0 bottom-0 w-full h-full bg-[#f5a032] transform translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-in-out z-0"
+                ></span>
+                <span class="relative z-10">Shop Now</span>
+              </button>
+              <div class="flex items-baseline gap-3">
+                <span class="text-2xl md:text-3xl text-gray-900 font-bold"
+                  >$89.99</span
+                >
+                <span class="text-lg md:text-xl text-orange-400 line-through"
+                  >$117.99</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+          <div class="space-y-6 text-center md:text-left order-2 md:order-1">
+            <h2
+              class="text-3xl md:text-5xl tracking-tight uppercase leading-tight md:leading-none hover:text-[#f5a032] duration-500 cursor-pointer"
+            >
+              Protein Whey
+            </h2>
+            <div class="space-y-4">
+              <p class="text-gray-800 font-medium">High-strength, 4000IU</p>
+              <p class="text-gray-500 leading-relaxed max-w-md mx-auto md:mx-0">
+                Vitamin D3 supplements are commonly recommended for people at
+                risk for vitamin D deficiency. Low vitamin D levels cause
+                depression, fatigue, and muscle weakness.
+              </p>
+            </div>
+            <div
+              class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-6 md:gap-8 pt-4"
+            >
+              <button
+                class="relative px-8 py-3 md:px-5 md:py-3 rounded-full border-[3px] border-white text-lg font-semibold text-white overflow-hidden group bg-[#0d9b4d] w-full sm:w-auto"
+              >
+                <span
+                  class="absolute left-0 bottom-0 w-full h-full bg-[#f5a032] transform translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-in-out z-0"
+                ></span>
+                <span class="relative z-10">Shop Now</span>
+              </button>
+              <div class="flex items-baseline gap-3">
+                <span class="text-2xl md:text-3xl text-gray-900 font-bold"
+                  >$59.99</span
+                >
+                <span class="text-lg md:text-xl text-orange-400 line-through"
+                  >$79.99</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="group relative flex justify-center items-center h-[300px] md:h-[400px] bg-[url('./img/features_product_dots.webp')] bg-center bg-no-repeat overflow-visible order-1 md:order-2"
+          >
+            <img
+              src="./img/features_product_shape02.avif"
+              alt="Green Leaves"
+              class="absolute bottom-10 right-4 md:right-[60px] bottom-[95px] w-[38%] md:w-[43%] h-auto object-contain z-10 drop-shadow-lg transition-transform duration-700 group-hover:-translate-x-4 ease-in-out"
+            />
+            <img
+              src="./img/features_product02.webp"
+              alt="Serious Mass"
+              class="relative z-20 w-[35%] md:w-[40%] h-auto drop-shadow-2xl"
+            />
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+          <div
+            class="group relative flex justify-center items-center h-[300px] md:h-[400px] bg-[url('./img/features_product_dots.webp')] bg-center bg-no-repeat overflow-visible"
+          >
+            <img
+              src="./img/features_product_shape03.png"
+              alt="Green Leaves"
+              class="absolute bottom-10 left-4 md:left-6 bottom-[95px] w-[45%] md:w-[55%] h-auto object-contain z-10 drop-shadow-lg transition-transform duration-700 group-hover:translate-x-4 ease-in-out"
+            />
+            <img
+              src="./img/features_product03.png"
+              alt="Serious Mass"
+              class="relative z-20 w-[40%] md:w-[45%] h-auto drop-shadow-2xl"
+            />
+          </div>
+
+          <div class="space-y-6 text-center md:text-left">
+            <h2
+              class="text-3xl md:text-5xl tracking-tight uppercase leading-tight md:leading-none hover:text-[#f5a032] duration-500 cursor-pointer"
+            >
+              Max Mass 3xl
+            </h2>
+            <div class="space-y-4">
+              <p class="text-gray-800 font-medium">High-strength, 4000IU</p>
+              <p class="text-gray-500 leading-relaxed max-w-md mx-auto md:mx-0">
+                Vitamin D3 supplements are commonly recommended for people at
+                risk for vitamin D deficiency. Low vitamin D levels cause
+                depression, fatigue, and muscle weakness.
+              </p>
+            </div>
+            <div
+              class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-6 md:gap-8 pt-4"
+            >
+              <button
+                class="relative px-8 py-3 md:px-5 md:py-3 rounded-full border-[3px] border-white text-lg font-semibold text-white overflow-hidden group bg-[#0d9b4d] w-full sm:w-auto"
+              >
+                <span
+                  class="absolute left-0 bottom-0 w-full h-full bg-[#f5a032] transform translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-in-out z-0"
+                ></span>
+                <span class="relative z-10">Shop Now</span>
+              </button>
+              <div class="flex items-baseline gap-3">
+                <span class="text-2xl md:text-3xl text-gray-900 font-bold"
+                  >$69.99</span
+                >
+                <span class="text-lg md:text-xl text-orange-400 line-through"
+                  >$89.99</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hidden lg:block absolute top-[35%] left-[-1%] z-[20]">
+        <img
+          src="./img/banner_shape01.png"
+          alt="Banner Shape 1"
+          class="w-30 object-cover"
+        />
+      </div>
+      <div class="hidden lg:block absolute top-[10%] right-[0%] z-[20]">
+        <img
+          src="./img/features_sec_shape01.png"
+          alt="Banner Shape 2"
+          class="w-30 object-cover"
+        />
+      </div>
+      <div class="hidden lg:block absolute top-[55%] right-[0%] z-[20]">
+        <img
+          src="./img/features_sec_shape01.png"
+          alt="Banner Shape 2"
+          class="w-30 object-cover"
+        />
+      </div>
+    </section>
+
+    <!-- PRODUCT SECTION ENDS HERE -->
+
+    <!-- ############################################################################# -->
+
+    <!-- PRICING SECTION STARTS HERE -->
+
+    <section class="py-15">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+          <!-- Card -->
+
+          <div
+            class="bg-white text-center rounded-lg group min-h-[420px] flex flex-col justify-between shadow-[0_12px_20px_-10px_rgba(0,0,0,0.25)]"
+          >
+            <!-- Image + Background -->
+            <div class="relative flex justify-center mb-10">
+              <!-- Half Circle Background -->
+              <div
+                class="absolute bottom-[-17px] w-48 h-24 bg-gray-200 rounded-b-full"
+              ></div>
+
+              <!-- Product Image -->
+              <img
+                src="./img/home_shop_thumb01.png"
+                alt="Product Image"
+                class="h-45 relative z-10 object-contain"
+              />
+            </div>
+
+            <!-- Content -->
+
+            <div>
+              <h3 class="uppercase text-base font-semibold text-gray-800 mb-3">
+                Antiaging and Longevity
+              </h3>
+
+              <p class="font-bold text-xl mb-3">Tk 49.99</p>
+
+              <div
+                class="flex justify-center items-center text-orange-400 mb-6 text-lg"
+              >
+                ★★★★★ <span class="text-gray-400 text-sm ml-2">(30)</span>
+              </div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex justify-center items-center gap-4 py-3">
+              <button
+                class="bg-green-500 text-white px-4 py-3 rounded-full hover:bg-[#f5a032]"
+              >
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+
+              <div
+                class="opacity-0 scale-90 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100"
+              >
+                <button
+                  class="relative px-5 py-3 md:px-5 md:py-3 rounded-full border-[3px] border-white text-lg font-semibold text-white overflow-hidden group bg-[#0d9b4d] w-full sm:w-auto"
+                >
+                  <span
+                    class="absolute left-0 bottom-0 w-full h-full bg-[#f5a032] transform translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-in-out z-0"
+                  ></span>
+                  <span class="relative z-10">Shop Now</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+
+          <div
+            class="bg-white text-center rounded-lg group min-h-[420px] flex flex-col justify-between shadow-[0_12px_20px_-10px_rgba(0,0,0,0.25)]"
+          >
+            <!-- Image + Background -->
+            <div class="relative flex justify-center mb-10">
+              <!-- Half Circle Background -->
+              <div
+                class="absolute bottom-[-17px] w-48 h-24 bg-[#a3d86d] rounded-b-full"
+              ></div>
+
+              <!-- Product Image -->
+              <img
+                src="./img/home_shop_thumb03.avif"
+                alt="Product Image"
+                class="h-45 relative z-10 object-contain"
+              />
+            </div>
+
+            <!-- Content -->
+            <div>
+              <h3 class="uppercase text-base font-semibold text-gray-800 mb-3">
+                Antiaging and Longevity
+              </h3>
+
+              <p class="font-bold text-xl mb-3">Tk 49.99</p>
+
+              <div
+                class="flex justify-center items-center text-orange-400 mb-6 text-lg"
+              >
+                ★★★★★ <span class="text-gray-400 text-sm ml-2">(30)</span>
+              </div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex justify-center items-center gap-4 py-3">
+              <button
+                class="bg-green-500 text-white px-4 py-3 rounded-full hover:bg-[#f5a032]"
+              >
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+
+              <div
+                class="opacity-0 scale-90 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100"
+              >
+                <button
+                  class="relative px-5 py-3 md:px-5 md:py-3 rounded-full border-[3px] border-white text-lg font-semibold text-white overflow-hidden group bg-[#0d9b4d] w-full sm:w-auto"
+                >
+                  <span
+                    class="absolute left-0 bottom-0 w-full h-full bg-[#f5a032] transform translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-in-out z-0"
+                  ></span>
+                  <span class="relative z-10">Shop Now</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+
+          <div
+            class="bg-white text-center rounded-lg group min-h-[420px] flex flex-col justify-between shadow-[0_12px_20px_-10px_rgba(0,0,0,0.25)]"
+          >
+            <!-- Image + Background -->
+            <div class="relative flex justify-center mb-10">
+              <!-- Half Circle Background -->
+              <div
+                class="absolute bottom-[-17px] w-48 h-24 bg-[#996bac] rounded-b-full"
+              ></div>
+
+              <!-- Product Image -->
+              <img
+                src="./img/home_shop_thumb04.avif"
+                alt="Product Image"
+                class="h-45 relative z-10 object-contain"
+              />
+            </div>
+
+            <!-- Content -->
+            <div>
+              <h3 class="uppercase text-base font-semibold text-gray-800 mb-3">
+                Antiaging and Longevity
+              </h3>
+
+              <p class="font-bold text-xl mb-3">Tk 49.99</p>
+
+              <div
+                class="flex justify-center items-center text-orange-400 mb-6 text-lg"
+              >
+                ★★★★★ <span class="text-gray-400 text-sm ml-2">(30)</span>
+              </div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex justify-center items-center gap-4 py-3">
+              <button
+                class="bg-green-500 text-white px-4 py-3 rounded-full hover:bg-[#f5a032]"
+              >
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+
+              <div
+                class="opacity-0 scale-90 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100"
+              >
+                <button
+                  class="relative px-5 py-3 md:px-5 md:py-3 rounded-full border-[3px] border-white text-lg font-semibold text-white overflow-hidden group bg-[#0d9b4d] w-full sm:w-auto"
+                >
+                  <span
+                    class="absolute left-0 bottom-0 w-full h-full bg-[#f5a032] transform translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-in-out z-0"
+                  ></span>
+                  <span class="relative z-10">Shop Now</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+
+          <div
+            class="bg-white text-center rounded-lg group min-h-[420px] flex flex-col justify-between shadow-[0_12px_20px_-10px_rgba(0,0,0,0.25)]"
+          >
+            <!-- Image + Background -->
+            <div class="relative flex justify-center mb-10">
+              <!-- Half Circle Background -->
+              <div
+                class="absolute bottom-[-17px] w-48 h-24 bg-[#25a1d0] rounded-b-full"
+              ></div>
+
+              <!-- Product Image -->
+              <img
+                src="./img/home_shop_thumb02.png"
+                alt="Product Image"
+                class="h-45 relative z-10 object-contain"
+              />
+            </div>
+
+            <!-- Content -->
+            <div>
+              <h3 class="uppercase text-base font-semibold text-gray-800 mb-3">
+                Antiaging and Longevity
+              </h3>
+
+              <p class="font-bold text-xl mb-3">Tk 49.99</p>
+
+              <div
+                class="flex justify-center items-center text-orange-400 mb-6 text-lg"
+              >
+                ★★★★★ <span class="text-gray-400 text-sm ml-2">(30)</span>
+              </div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="flex justify-center items-center gap-4 py-3">
+              <button
+                class="bg-green-500 text-white px-4 py-3 rounded-full hover:bg-[#f5a032]"
+              >
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+              <div
+                class="opacity-0 scale-90 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100"
+              >
+                <button
+                  class="relative px-5 py-3 md:px-5 md:py-3 rounded-full border-[3px] border-white text-lg font-semibold text-white overflow-hidden group bg-[#0d9b4d] w-full sm:w-auto"
+                >
+                  <span
+                    class="absolute left-0 bottom-0 w-full h-full bg-[#f5a032] transform translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-in-out z-0"
+                  ></span>
+                  <span class="relative z-10">Shop Now</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION ENDS HERE -->
+
+    <!-- ############################################################################# -->
+
+    <!-- VIDEO PLAYBACK SECTION STARTS HERE -->
+
+    <section
+      id="video-playback"
+      class="video-section min-h-150 bg-cover bg-center bg-no-repeat relative py-24 overflow-hidden z-1"
+    >
+      <div class="absolute inset-0 z-1 bg-[#0a0a0a] opacity-85"></div>
+
+      <div
+        class="absolute -top-1 left-0 w-full h-12 z-10 bg-repeat-x bg-bottom pointer-events-none"
+        style="
+          background-image: url(&quot;./img/video_top_mask.png&quot;);
+          background-size: auto 100%;
+        "
+      ></div>
+
+      <div
+        class="absolute -bottom-1 left-0 w-full h-12 z-10 bg-repeat-x bg-top pointer-events-none"
+        style="
+          background-image: url(&quot;./img/video_bottom_mask.png&quot;);
+          background-size: auto 100%;
+        "
+      ></div>
+
+      <div class="absolute z-20 left-0 bottom-0 w-32 md:w-40">
+        <img
+          src="./img/video_shape01_c7268870-bd95-4dca-a7ce-141f63bc7cd0.png"
+          alt="shape"
+          class="w-full transition-all duration-300 ease-in-out"
+        />
+      </div>
+
+      <div class="absolute z-20 right-0 bottom-0 w-32 md:w-40">
+        <img
+          src="./img/video_shape02_0d75be31-08e5-4c25-bc04-c50f7d2c90fd.png"
+          alt="shape"
+          class="w-full transition-all duration-300 ease-in-out"
+        />
+      </div>
+
+      <div
+        class="container mx-auto px-6 relative z-30 h-full flex justify-center items-center py-30"
+      >
+        <div class="video-btn">
+          <a
+            href="#"
+            class="inline-flex items-center justify-center w-32 h-32 bg-[#0d9b4d] rounded-full text-white text-3xl transition-all duration-500 animate-ripple hover:pause-animation"
+          >
+            <i class="fa-solid fa-play ml-1"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <style>
+      @keyframes ripple-white {
+        0% {
+          box-shadow:
+            0 0 0 0 rgba(13, 155, 77, 0.3),
+            0 0 0 10px rgba(13, 155, 77, 0.3),
+            0 0 0 20px rgba(13, 155, 77, 0.3);
+        }
+        100% {
+          box-shadow:
+            0 0 0 10px rgba(13, 155, 77, 0.3),
+            0 0 0 20px rgba(13, 155, 77, 0.3),
+            0 0 0 30px rgba(255, 255, 255, 0);
+        }
+      }
+
+      .animate-ripple {
+        animation: ripple-white 1s linear infinite;
+      }
+      .pause-animation {
+        animation-play-state: paused;
+      }
+    </style>
+
+    <!-- VIDEO PLAYBACK SECTION ENDS HERE -->
+
+    <!-- ############################################################################# -->
+
+    <!-- PROGRESS CIRCLES SECTION STARTS HERE -->
+
+    <section class="py-20 px-4">
+      <div class="max-w-7xl mx-auto">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8"
+        >
+          <div
+            class="flex items-center gap-4 p-6 bg-white shadow-md border border-gray-100 rounded-sm"
+          >
+            <div class="relative w-16 h-16" data-percent="65">
+              <svg class="w-full h-full -rotate-90">
+                <circle
+                  cx="32"
+                  cy="32"
+                  r="28"
+                  stroke="#f3f4f6"
+                  stroke-width="5"
+                  fill="none"
+                />
+                <circle
+                  cx="32"
+                  cy="32"
+                  r="28"
+                  stroke="#f59e0b"
+                  stroke-width="5"
+                  fill="none"
+                  stroke-dasharray="176"
+                  stroke-dashoffset="176"
+                  stroke-linecap="round"
+                  class="progress-circle transition-all duration-[1500ms] ease-out"
+                />
+              </svg>
+              <span
+                class="absolute inset-0 flex items-center justify-center text-xs font-bold text-gray-800"
+                >65%</span
+              >
+            </div>
+            <div>
+              <h3
+                class="text-md font-extrabold uppercase tracking-tight text-[#222222]"
+              >
+                Active Members
+              </h3>
+              <p class="text-[#f59e0b] text-xs opacity-80">
+                Yes we did it asap software
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="flex items-center gap-4 p-6 bg-white shadow-md border border-gray-100 rounded-sm"
+          >
+            <div class="relative w-16 h-16" data-percent="90">
+              <svg class="w-full h-full -rotate-90">
+                <circle
+                  cx="32"
+                  cy="32"
+                  r="28"
+                  stroke="#f3f4f6"
+                  stroke-width="5"
+                  fill="none"
+                />
+                <circle
+                  cx="32"
+                  cy="32"
+                  r="28"
+                  stroke="#f59e0b"
+                  stroke-width="5"
+                  fill="none"
+                  stroke-dasharray="176"
+                  stroke-dashoffset="176"
+                  stroke-linecap="round"
+                  class="progress-circle transition-all duration-[1500ms] ease-out"
+                />
+              </svg>
+              <span
+                class="absolute inset-0 flex items-center justify-center text-xs font-bold text-gray-800"
+                >90%</span
+              >
+            </div>
+            <div>
+              <h3
+                class="text-md font-extrabold uppercase tracking-tight text-[#222222]"
+              >
+                Projects Done
+              </h3>
+              <p class="text-[#f59e0b] text-xs opacity-80">
+                Yes we did it asap software
+              </p>
+            </div>
+          </div>
+
+          <div class="md:col-span-2 lg:col-span-1 flex justify-center">
+            <div
+              class="flex items-center gap-4 p-6 bg-white shadow-md border border-gray-100 rounded-sm w-full md:max-w-[calc(50%-12px)] lg:max-w-full"
+            >
+              <div class="relative w-16 h-16" data-percent="80">
+                <svg class="w-full h-full -rotate-90">
+                  <circle
+                    cx="32"
+                    cy="32"
+                    r="28"
+                    stroke="#f3f4f6"
+                    stroke-width="5"
+                    fill="none"
+                  />
+                  <circle
+                    cx="32"
+                    cy="32"
+                    r="28"
+                    stroke="#f59e0b"
+                    stroke-width="5"
+                    fill="none"
+                    stroke-dasharray="176"
+                    stroke-dashoffset="176"
+                    stroke-linecap="round"
+                    class="progress-circle transition-all duration-[1500ms] ease-out"
+                  />
+                </svg>
+                <span
+                  class="absolute inset-0 flex items-center justify-center text-xs font-bold text-gray-800"
+                  >80%</span
+                >
+              </div>
+              <div>
+                <h3
+                  class="text-md font-extrabold uppercase tracking-tight text-[#222222]"
+                >
+                  Get Rewards
+                </h3>
+                <p class="text-[#f59e0b] text-xs opacity-80">
+                  Yes we did it asap software
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+
+    <!-- PROGRESS CIRCLES SECTION ENDS HERE -->
+
+    <!-- ############################################################################# -->
+
+    <!-- INGREDIENT SECTION STARTS HERE -->
+
+    <section
+      id="ingredient"
+      class="relative py-16 lg:py-24 font-roboto overflow-hidden bg-white"
+    >
+      <div class="container mx-auto px-6 lg:max-w-7xl">
+        <div
+          class="flex flex-col lg:flex-row items-center justify-center gap-7 lg:gap-10"
+        >
+          <div class="w-full lg:w-5/12 relative flex justify-center">
+            <img
+              src="./img/ingredients_shape_3fd21533-6d88-4ac8-af2f-415082b53a2c.png"
+              class="absolute -left-20 bottom-5 z-0 pointer-events-none"
+              alt="shape"
+            />
+            <div class="relative z-10 w-4/5 md:w-3/4 lg:w-3/4">
+              <img
+                src="./img/ingredients_img_935aff4a-681c-4796-b32f-2c04b1334309.png"
+                alt="Protein Whey"
+                class="h-auto w-full drop-shadow-3xl"
+              />
+            </div>
+          </div>
+
+          <div class="w-full lg:w-7/12 p-3">
+            <div class="mb-14 text-center lg:text-left">
+              <p
+                class="text-[#ff9d2d] font-bold uppercase text-[13px] tracking-wide mb-3"
+              >
+                .. Increased Energy With Suxnix ..
+              </p>
+              <h2
+                class="text-[#1a1a1a] text-3xl md:text-4xl lg:text-5xl font-bold uppercase"
+              >
+                Suxnix Ingredients
+              </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+              <div
+                class="flex flex-col items-center lg:items-start text-center lg:text-left group p-2"
+              >
+                <div
+                  class="hover:transition-all duration-300 ease-linear hover:translate-y-2 mb-6 w-24 h-24 p-1"
+                >
+                  <img
+                    src="./img/ingredients_item01_e2ff04ee-49fd-4493-8a4a-3c4ab47d124f.png"
+                    class="w-full h-full object-cover overflow-visible"
+                    alt="Diet"
+                  />
+                </div>
+                <div class="p-1">
+                  <h5
+                    class="text-[17px] font-bold uppercase pl-2 border-l-3 border-[#ff9d2d] text-[#1a1a1a] mb-2 leading-snug"
+                  >
+                    Helps You Stick To Your Diet
+                  </h5>
+                  <p
+                    class="text-slate-600 text-[14px] leading-relaxed max-w-[250px] mx-auto lg:mx-0"
+                  >
+                    A thing added to something else in order to complete or
+                    enhance it.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="flex flex-col items-center lg:items-start text-center lg:text-left group p-2"
+              >
+                <div
+                  class="hover:transition-all duration-300 ease-linear hover:translate-y-2 mb-6 w-24 h-24 p-1"
+                >
+                  <img
+                    src="./img/ingredients_item02.png"
+                    class="w-full h-full object-cover overflow-visible"
+                    alt="Carbs"
+                  />
+                </div>
+                <div class="p-1">
+                  <h5
+                    class="text-[17px] font-bold uppercase pl-2 border-l-3 border-[#ff9d2d] text-[#1a1a1a] mb-2 leading-snug"
+                  >
+                    Only 3g Net Carbs In Every Jar
+                  </h5>
+                  <p
+                    class="text-slate-600 text-[14px] leading-relaxed max-w-[250px] mx-auto lg:mx-0"
+                  >
+                    A thing added to something else in order to complete or
+                    enhance it.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="flex flex-col items-center lg:items-start text-center lg:text-left group p-2"
+              >
+                <div
+                  class="hover:transition-all duration-300 ease-linear hover:translate-y-2 mb-6 w-24 h-24 p-1"
+                >
+                  <img
+                    src="./img/ingredients_item03.png"
+                    class="w-full h-full object-cover overflow-visible"
+                    alt="Fuel"
+                  />
+                </div>
+                <div class="p-1">
+                  <h5
+                    class="text-[17px] font-bold uppercase pl-2 border-l-3 border-[#ff9d2d] text-[#1a1a1a] mb-2 leading-snug"
+                  >
+                    Ingredients To Fuel Your Body
+                  </h5>
+                  <p
+                    class="text-slate-600 text-[14px] leading-relaxed max-w-[250px] mx-auto lg:mx-0"
+                  >
+                    A thing added to something else in order to complete or
+                    enhance it.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="flex flex-col items-center lg:items-start text-center lg:text-left group p-2"
+              >
+                <div
+                  class="hover:transition-all duration-300 ease-linear hover:translate-y-2 mb-6 w-24 h-24 p-1"
+                >
+                  <img
+                    src="./img/ingredients_item04.png"
+                    class="w-full h-full object-cover overflow-visible"
+                    alt="Clean"
+                  />
+                </div>
+                <div class="p-1">
+                  <h5
+                    class="text-[17px] font-bold uppercase pl-2 border-l-3 border-[#ff9d2d] text-[#1a1a1a] mb-2 leading-snug"
+                  >
+                    Clean Ingredients Only
+                  </h5>
+                  <p
+                    class="text-slate-600 text-[14px] leading-relaxed max-w-[250px] mx-auto lg:mx-0"
+                  >
+                    A thing added to something else in order to complete or
+                    enhance it.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INGREDIENT SECTION ENDS HERE -->
+
+    <!-- ############################################################################# -->
+
+    <!-- FORMULA SECTION STARTS HERE -->
+
+    <section
+      class="relative py-16 lg:py-24 overflow-hidden bg-slate-200 font-roboto"
+    >
+      <div class="container mx-auto px-6 lg:max-w-7xl">
+        <div
+          class="flex flex-col lg:flex-row-reverse items-center justify-between gap-12 lg:gap-20"
+        >
+          <div class="w-full lg:w-1/2 flex justify-center lg:justify-end">
+            <div class="relative max-w-md lg:max-w-full">
+              <img
+                src="./img/formula_img.png"
+                alt="Suxnix Formula"
+                class="w-full h-auto drop-shadow-xl"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <div class="w-full lg:w-1/2 text-left lg:text-left md:pl-5">
+            <div class="mb-8">
+              <span
+                class="text-[#77bc39] font-bold uppercase text-[15px] tracking-widest block mb-4"
+              >
+                .. Suxnix Formula ..
+              </span>
+              <h2
+                class="text-[#1a1a1a] text-3xl md:text-4xl lg:text-5xl font-bold uppercase leading-tight"
+              >
+                Why We Chose This Formula
+              </h2>
+            </div>
+
+            <a
+              href="#"
+              class="inline-block px-10 py-4 rounded-full font-bold text-white uppercase tracking-wider transition-all duration-500 bg-[linear-gradient(to_right,#94be26,#65b021,#94be26)] bg-[length:200%_auto] hover:bg-right hover:shadow-lg active:scale-95"
+            >
+              Know More
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULA SECTION ENDS HERE -->
+
+    <!-- ############################################################################# -->
+
+    <!-- PRICING SECTION STARTS HERE -->
+
+    <section id="pricing" class="bg-[#f5f5f5] py-18 lg:py-24">
+      <div class="container mx-auto px-10 md:px-15 max-w-7xl">
+        <div class="text-center mb-16 flex flex-col items-center">
+          <p
+            class="text-[#faa432] font-bold uppercase tracking-widest text-md mb-4"
+          >
+            .. Suxnix Plans ..
+          </p>
+          <h2
+            class="text-[#222222] text-4xl lg:text-5xl font-extrabold uppercase tracking-tight"
+          >
+            Supplement Packages
+          </h2>
+        </div>
+
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-end justify-items-center gap-8"
+        >
+          <!-- card 1 -->
+          <div class="relative group">
+            <div
+              class="bg-white border-2 border-white rounded-xl p-8 text-center transition-all duration-300 hover:border-[#faa432] ease-linear"
+            >
+              <div class="">
+                <span
+                  class="uppercase text-[#222222] text-lg font-bold block tracking-wider"
+                  >1 Bottle Of</span
+                >
+                <h3
+                  class="text-3xl font-black text-[#222222] uppercase leading-tight mb-1"
+                >
+                  Suxnix
+                </h3>
+                <p class="text-lg capitalize text-[#222222] font-bold">
+                  (1 x 250 Veggie Caps Bottle)
+                </p>
+              </div>
+
+              <div class="py-8 flex justify-center">
+                <img
+                  src="./img/pricing_01.png"
+                  alt="Suxnix"
+                  class="h-48 object-contain"
+                />
+              </div>
+
+              <div class="flex items-center justify-center gap-2 mb-2">
+                <span
+                  class="text-5xl text-[#222222] font-black group-hover:text-[#faa432] transition-all duration-300 ease-linear"
+                  >$69</span
+                >
+                <span
+                  class="text-left text-md font-semibold text-[#777777] group-hover:text-[#faa432] transition-all duration-300 ease-linear leading-tight"
+                  >Per <br />
+                  Bottle</span
+                >
+              </div>
+              <h5 class="text-[#818181] font-bold text-lg mb-2">($69 TOTAL)</h5>
+
+              <div class="mb-8">
+                <h4 class="text-[#faa432] text-3xl font-black uppercase mb-2">
+                  Save 14%
+                </h4>
+                <span class="text-[#faa432] text-lg font-semibold"
+                  >+ Free Shipping</span
+                >
+              </div>
+
+              <a
+                href="#"
+                class="block bg-[#faa432] text-white rounded-md p-3 hover:bg-white hover:text-[#faa432] transition-all duration-300 ease-linear border-2 border-[#faa432]"
+              >
+                <span
+                  class="block font-black text-xl uppercase leading-none mb-1"
+                  >Buy Now</span
+                >
+                <span class="block text-xs uppercase font-bold tracking-normal"
+                  >365 Day Full Money Back Guaranteed</span
+                >
+              </a>
+            </div>
+          </div>
+
+          <!-- card 2 -->
+          <div class="relative group">
+            <div
+              class="bg-[#818181] text-white text-center py-1 rounded-md font-bold uppercase text-md tracking-widest group-hover:bg-[#faa432] transition-all duration-300 ease-linear mb-2"
+            >
+              ★ Most Popular ★
+            </div>
+            <div
+              class="bg-white border-2 border-white rounded-xl p-8 text-center transition-all duration-300 group-hover:border-[#faa432] ease-linear"
+            >
+              <div class="">
+                <span
+                  class="uppercase text-[#222222] text-lg font-bold block tracking-wider"
+                  >1 Bottle Of</span
+                >
+                <h3
+                  class="text-3xl font-black text-[#222222] uppercase leading-tight mb-1"
+                >
+                  Suxnix
+                </h3>
+                <p class="text-lg capitalize text-[#222222] font-bold">
+                  (1 x 250 Veggie Caps Bottle)
+                </p>
+              </div>
+
+              <div class="py-8 flex justify-center">
+                <img
+                  src="./img/pricing_02.png"
+                  alt="Suxnix"
+                  class="h-48 object-contain"
+                />
+              </div>
+
+              <div class="flex items-center justify-center gap-2 mb-2">
+                <span
+                  class="text-5xl text-[#222222] font-black group-hover:text-[#faa432] transition-all duration-300 ease-linear"
+                  >$69</span
+                >
+                <span
+                  class="text-left text-md font-semibold text-[#777777] group-hover:text-[#faa432] transition-all duration-300 ease-linear leading-tight"
+                  >Per <br />
+                  Bottle</span
+                >
+              </div>
+              <h5 class="text-[#818181] font-bold text-lg mb-2">($69 TOTAL)</h5>
+
+              <div class="mb-8">
+                <h4 class="text-[#faa432] text-3xl font-black uppercase mb-2">
+                  Save 14%
+                </h4>
+                <span class="text-[#faa432] text-lg font-semibold"
+                  >+ Free Shipping</span
+                >
+              </div>
+
+              <a
+                href="#"
+                class="block bg-[#faa432] text-white rounded-md p-3 hover:bg-white hover:text-[#faa432] transition-all duration-300 ease-linear border-2 border-[#faa432]"
+              >
+                <span
+                  class="block font-black text-xl uppercase leading-none mb-1"
+                  >Buy Now</span
+                >
+                <span class="block text-xs uppercase font-bold tracking-normal"
+                  >365 Day Full Money Back Guaranteed</span
+                >
+              </a>
+            </div>
+          </div>
+
+          <!-- card 3 -->
+          <div class="relative group">
+            <div
+              class="text-white text-center py-1 rounded-md font-bold uppercase text-md tracking-widest bg-[#faa432] mb-2"
+            >
+              ✓ Best Value
+            </div>
+            <div
+              class="bg-white border-2 rounded-xl p-8 text-center transition-all duration-300 border-[#faa432] ease-linear"
+            >
+              <div class="">
+                <span
+                  class="uppercase text-[#222222] text-lg font-bold block tracking-wider"
+                  >1 Bottle Of</span
+                >
+                <h3
+                  class="text-3xl font-black text-[#222222] uppercase leading-tight mb-1"
+                >
+                  Suxnix
+                </h3>
+                <p class="text-lg capitalize text-[#222222] font-bold">
+                  (1 x 250 Veggie Caps Bottle)
+                </p>
+              </div>
+
+              <div class="py-8 flex justify-center">
+                <img
+                  src="./img/pricing_03.png?v=1737217949"
+                  alt="Suxnix"
+                  class="h-48 object-contain"
+                />
+              </div>
+
+              <div class="flex items-center justify-center gap-2 mb-2">
+                <span class="text-5xl text-[#faa432] font-black">$69</span>
+                <span
+                  class="text-left text-md font-semibold text-[#faa432] leading-tight"
+                  >Per <br />
+                  Bottle</span
+                >
+              </div>
+              <h5 class="text-[#818181] font-bold text-lg mb-2">($69 TOTAL)</h5>
+
+              <div class="mb-8">
+                <h4 class="text-[#faa432] text-3xl font-black uppercase mb-2">
+                  Save 14%
+                </h4>
+                <span class="text-[#faa432] text-lg font-semibold"
+                  >+ Free Shipping</span
+                >
+              </div>
+
+              <a
+                href="#"
+                class="block bg-[#faa432] text-white rounded-md p-3 hover:bg-white hover:text-[#faa432] transition-all duration-300 ease-linear border-2 border-[#faa432]"
+              >
+                <span
+                  class="block font-black text-xl uppercase leading-none mb-1"
+                  >Buy Now</span
+                >
+                <span class="block text-xs uppercase font-bold tracking-normal"
+                  >365 Day Full Money Back Guaranteed</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION ENDS HERE ✓ ★-->
+
+    <!-- ############################################################################# -->
+
+    <!-- TESTIMONIAL AREA STARTS HERE -->
+
+    <section
+      id="testimonial"
+      class="testimonial-area bg-cover bg-center bg-no-repeat relative py-24 overflow-hidden bg-black"
+    >
+      <div class="absolute inset-0 z-1 bg-[#0a0a0a] opacity-85"></div>
+      <div
+        class="absolute -top-1 left-0 w-full h-12 z-20 bg-repeat-x bg-bottom pointer-events-none"
+        style="
+          background-image: url(&quot;./img/testimonial_top_shape.png&quot;);
+          background-size: auto 100%;
+        "
+      ></div>
+
+      <!-- <div class="absolute inset-0 z-0">
+        <img
+          src="./img/testimonial_bg.jpg"
+          class="w-full h-full object-cover"
+          alt="background"
+        />
+        <div class="absolute inset-0 z-1 bg-[#0a0a0a] opacity-85"></div>
+      </div> -->
+
+      <div
+        class="absolute -bottom-1 left-0 w-full h-12 z-20 bg-repeat-x bg-top pointer-events-none"
+        style="
+          background-image: url(&quot;./img/testimonial_bottom_shape.png&quot;);
+          background-size: auto 100%;
+        "
+      ></div>
+
+      <div class="container mx-auto px-6 relative z-10">
+        <div class="max-w-4xl mx-auto overflow-hidden">
+          <div
+            id="testimonial-slider"
+            class="flex transition-transform duration-500 ease-in-out"
+          >
+            <div class="min-w-full flex flex-col items-center text-center px-4">
+              <div class="flex gap-1 text-[#faa432] mb-8 text-xl">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star-half-alt"></i>
+              </div>
+              <p
+                class="text-white text-lg md:text-2xl italic leading-relaxed mb-10 font-medium"
+              >
+                "Becoming more involved in administration within the
+                (MidMichigan) health system over the years, I had been
+                researching options for further education that would assist in
+                this transition and fit my busy schedule"
+              </p>
+              <div class="flex flex-col items-center">
+                <div
+                  class="w-20 h-20 rounded-full overflow-hidden mb-4 shadow-2xl"
+                >
+                  <img
+                    src="./img/testi_avatar01.jpg"
+                    alt="User"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <h5
+                  class="text-white font-bold uppercase tracking-wider text-lg"
+                >
+                  Lempor Kooper
+                </h5>
+              </div>
+            </div>
+
+            <div class="min-w-full flex flex-col items-center text-center px-4">
+              <div class="flex gap-1 text-[#ff9d2d] mb-8 text-xl">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i>
+              </div>
+              <p
+                class="text-white text-lg md:text-2xl italic leading-relaxed mb-10 font-medium"
+              >
+                "Becoming more involved in administration within the
+                (MidMichigan) health system over the years, I had been
+                researching options for further education that would assist in
+                this transition and fit my busy schedule"
+              </p>
+              <div class="flex flex-col items-center">
+                <div
+                  class="w-20 h-20 rounded-full overflow-hidden mb-4 shadow-2xl"
+                >
+                  <img
+                    src="./img/testi_avatar02.jpg"
+                    alt="User"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <h5
+                  class="text-white font-bold uppercase tracking-wider text-lg"
+                >
+                  Janeta Cooper
+                </h5>
+              </div>
+            </div>
+
+            <div class="min-w-full flex flex-col items-center text-center px-4">
+              <div class="flex gap-1 text-[#faa432] mb-8 text-xl">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i>
+              </div>
+              <p
+                class="text-white text-lg md:text-2xl italic leading-relaxed mb-10 font-medium"
+              >
+                "Becoming more involved in administration within the
+                (MidMichigan) health system over the years, I had been
+                researching options for further education that would assist in
+                this transition and fit my busy schedule"
+              </p>
+              <div class="flex flex-col items-center">
+                <div
+                  class="w-20 h-20 rounded-full overflow-hidden mb-4 shadow-2xl"
+                >
+                  <img
+                    src="./img/testi_avatar03.jpg"
+                    alt="User"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <h5
+                  class="text-white font-bold uppercase tracking-wider text-lg"
+                >
+                  Harry Kooper
+                </h5>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="hidden md:flex absolute top-1/2 -translate-y-1/2 left-0 right-0 justify-between px-2 pointer-events-none"
+          >
+            <button
+              id="prevTesti"
+              class="w-14 h-14 rounded-full bg-[#1a9d4a]/20 border border-white/10 text-white flex items-center justify-center hover:bg-[#1a9d4a] transition-all pointer-events-auto group"
+            >
+              <i class="fas fa-long-arrow-alt-left text-xl"></i>
+            </button>
+            <button
+              id="nextTesti"
+              class="w-14 h-14 rounded-full bg-[#1a9d4a]/20 border border-white/10 text-white flex items-center justify-center hover:bg-[#1a9d4a] transition-all pointer-events-auto group"
+            >
+              <i class="fas fa-long-arrow-alt-right text-xl"></i>
+            </button>
+          </div>
+
+          <div id="dot-container" class="flex justify-center gap-3 mt-12">
+            <span
+              class="dot w-8 h-3 rounded-full bg-gray-100 cursor-pointer transition-all duration-300"
+              data-index="0"
+            ></span>
+            <span
+              class="dot w-3 h-3 rounded-full bg-gray-100 cursor-pointer transition-all duration-300"
+              data-index="1"
+            ></span>
+            <span
+              class="dot w-3 h-3 rounded-full bg-gray-100 cursor-pointer transition-all duration-300"
+              data-index="2"
+            ></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL AREA ENDS HERE -->
+
+    <!-- ############################################################################# -->
+
+    <!-- NEWS AND QUESTIONS SECTION STARTS HERE  -->
+
+    <section id="news-faq" class="relative py-24 bg-white overflow-hidden">
+      <div class="container mx-auto px-6 sm:px-10 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <div class="w-full p-2">
+            <div class="mb-12">
+              <p
+                class="text-[#faa432] font-bold tracking-[0.2em] uppercase text-md mb-3"
+              >
+                .. Suxnix News ..
+              </p>
+              <h2
+                class="text-3xl sm:text-4xl md:text-5xl font-bold text-[#222222] uppercase tracking-tight cursor-default"
+              >
+                Latest News
+              </h2>
+            </div>
+
+            <div class="space-y-10">
+              <div class="flex flex-col sm:flex-row gap-6 group">
+                <div
+                  class="w-38 h-34 shrink-0 overflow-hidden rounded-xl shadow-sm"
+                >
+                  <img
+                    src="./img/inner_blog_thumb03.jpg"
+                    alt="News 1"
+                    class="w-full h-full object-cover transition-transform duration-700"
+                  />
+                </div>
+                <div class="flex flex-col justify-center flex-grow">
+                  <div
+                    class="flex items-center justify-between mb-3 text-md font-medium"
+                  >
+                    <span
+                      class="text-[#222222] hover:text-[#faa432] uppercase tracking-wider cursor-pointer transition-colors"
+                      >Business</span
+                    >
+                    <span class="text-[#777777]"
+                      ><i class="far fa-clock mr-1 text-[#777777]"></i> January
+                      16, 2025</span
+                    >
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-[#222222] mb-4 hover:text-[#faa432] tracking-tight cursor-pointer transition-colors uppercase line-clamp-1"
+                  >
+                    <a href=""
+                      >Laboris nisi ut aliquip ex ea commodo consequat, Duis
+                      aute irure dolor.</a
+                    >
+                  </h3>
+                  <div
+                    class="flex items-center justify-between gap-4 text-md tracking-tighter"
+                  >
+                    <span class="cursor-pointer"
+                      >Posted by -
+                      <span class="text-[#faa432]">Web Developer</span></span
+                    >
+                    <span class="text-[#777777]"
+                      ><i class="far fa-envelope mr-1 text-[#777777]"></i>
+                      0</span
+                    >
+                    <span class="text-[#777777]"
+                      ><i class="far fa-eye mr-1 text-[#777777]"></i> K</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-6 group">
+                <div
+                  class="w-38 h-34 shrink-0 overflow-hidden rounded-xl shadow-sm"
+                >
+                  <img
+                    src="./img/inner_blog_thumb02.jpg"
+                    alt="News 1"
+                    class="w-full h-full object-cover transition-transform duration-700"
+                  />
+                </div>
+                <div class="flex flex-col justify-center flex-grow">
+                  <div
+                    class="flex items-center justify-between mb-3 text-md font-medium"
+                  >
+                    <span
+                      class="text-[#222222] hover:text-[#faa432] uppercase tracking-wider cursor-pointer transition-colors"
+                      >Business</span
+                    >
+                    <span class="text-[#777777]"
+                      ><i class="far fa-clock mr-1 text-[#777777]"></i> January
+                      16, 2025</span
+                    >
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-[#222222] mb-4 hover:text-[#faa432] tracking-tight cursor-pointer transition-colors uppercase line-clamp-1"
+                  >
+                    <a href=""
+                      >Adipisicing elit sed do eiusmod tempor incididunt ut
+                      labore et dolore.</a
+                    >
+                  </h3>
+                  <div
+                    class="flex items-center justify-between gap-4 text-md tracking-tighter"
+                  >
+                    <span class="cursor-pointer"
+                      >Posted by -
+                      <span class="text-[#faa432]">Web Developer</span></span
+                    >
+                    <span class="text-[#777777]"
+                      ><i class="far fa-envelope mr-1 text-[#777777]"></i>
+                      0</span
+                    >
+                    <span class="text-[#777777]"
+                      ><i class="far fa-eye mr-1 text-[#777777]"></i> K</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-6 group">
+                <div
+                  class="w-38 h-34 shrink-0 overflow-hidden rounded-xl shadow-sm"
+                >
+                  <img
+                    src="./img/inner_blog_thumb01.jpg"
+                    alt="News 1"
+                    class="w-full h-full object-cover transition-transform duration-700"
+                  />
+                </div>
+                <div class="flex flex-col justify-center flex-grow">
+                  <div
+                    class="flex items-center justify-between mb-3 text-md font-medium"
+                  >
+                    <span
+                      class="text-[#222222] hover:text-[#faa432] uppercase tracking-wider cursor-pointer transition-colors"
+                      >Design</span
+                    >
+                    <span class="text-[#777777]"
+                      ><i class="far fa-clock mr-1 text-[#777777]"></i> January
+                      16, 2025</span
+                    >
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-[#222222] mb-4 hover:text-[#faa432] tracking-tight cursor-pointer transition-colors uppercase line-clamp-1"
+                  >
+                    <a href=""
+                      >Lorem ipsum dolor sit amet consecte cing elit sed do
+                      eiusmod tempor.</a
+                    >
+                  </h3>
+                  <div
+                    class="flex items-center justify-between gap-4 text-md tracking-tighter"
+                  >
+                    <span class="cursor-pointer"
+                      >Posted by -
+                      <span class="text-[#faa432]">Web Developer</span></span
+                    >
+                    <span class="text-[#777777]"
+                      ><i class="far fa-envelope mr-1 text-[#777777]"></i>
+                      0</span
+                    >
+                    <span class="text-[#777777]"
+                      ><i class="far fa-eye mr-1 text-[#777777]"></i> K</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="w-full p-2">
+            <div class="mb-12">
+              <p
+                class="text-[#faa432] font-bold tracking-[0.2em] uppercase text-md mb-3"
+              >
+                .. Common Questions ..
+              </p>
+              <h2
+                class="text-3xl sm:text-4xl md:text-5xl font-bold text-[#222222] uppercase leading-tight cursor-default"
+              >
+                Frequently Asked Questions
+              </h2>
+            </div>
+
+            <div class="space-y-2">
+              <div
+                class="faq-item border border-transparent border-b-gray-100 transition-all duration-300"
+              >
+                <button
+                  class="faq-btn w-full flex items-center justify-between py-3 px-3 md:py-6 md:px-6 text-left group"
+                >
+                  <span class="flex items-center gap-4">
+                    <span class="text-[#faa432] font-bold text-lg">01.</span>
+                    <span
+                      class="font-bold text-[#222222] uppercase tracking-tight transition-colors"
+                      >Suxnix ingredients provides a searchable ?
+                    </span>
+                  </span>
+                  <i
+                    class="fas fa-chevron-down text-gray-400 text-md transition-transform duration-300"
+                  ></i>
+                </button>
+                <div
+                  class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out px-6"
+                >
+                  <p class="pb-6 text-[#777777] leading-relaxed text-[15px]">
+                    There are many variations of passages of lorem ipsum that
+                    available but the majority have alteration in some form by
+                    injected humour. There are many variations of passages.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="faq-item border border-transparent border-b-gray-100 transition-all duration-300"
+              >
+                <button
+                  class="faq-btn w-full flex items-center justify-between py-3 px-3 md:py-6 md:px-6 text-left group"
+                >
+                  <span class="flex items-center gap-4">
+                    <span class="text-[#faa432] font-bold text-lg">02.</span>
+                    <span
+                      class="font-bold text-[#222222] uppercase tracking-tight transition-colors"
+                      >How to edit Suxnix themes ?
+                    </span>
+                  </span>
+                  <i
+                    class="fas fa-chevron-down text-gray-400 text-md transition-transform duration-300"
+                  ></i>
+                </button>
+                <div
+                  class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out px-6"
+                >
+                  <p class="pb-6 text-[#777777] leading-relaxed text-[15px]">
+                    There are many variations of passages of lorem ipsum that
+                    available but the majority have alteration in some form by
+                    injected humour. There are many variations of passages.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="faq-item border border-transparent border-b-gray-100 transition-all duration-300"
+              >
+                <button
+                  class="faq-btn w-full flex items-center justify-between py-3 px-3 md:py-6 md:px-6 text-left group"
+                >
+                  <span class="flex items-center gap-4">
+                    <span class="text-[#faa432] font-bold text-lg">03.</span>
+                    <span
+                      class="font-bold text-[#222222] uppercase tracking-tight transition-colors"
+                      >Suxnix app is a powerful application ?</span
+                    >
+                  </span>
+                  <i
+                    class="fas fa-chevron-down text-gray-400 text-md transition-transform duration-300"
+                  ></i>
+                </button>
+                <div
+                  class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out px-6"
+                >
+                  <p class="pb-6 text-[#777777] leading-relaxed text-[15px]">
+                    There are many variations of passages of lorem ipsum that
+                    available but the majority have alteration in some form by
+                    injected humour. There are many variations of passages.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="faq-item border border-transparent border-b-gray-100 transition-all duration-300"
+              >
+                <button
+                  class="faq-btn w-full flex items-center justify-between py-3 px-3 md:py-6 md:px-6 text-left group"
+                >
+                  <span class="flex items-center gap-4">
+                    <span class="text-[#faa432] font-bold text-lg">04.</span>
+                    <span
+                      class="font-bold text-[#222222] uppercase tracking-tight transition-colors"
+                      >Latest version thorough Suxnix powerful ?</span
+                    >
+                  </span>
+                  <i
+                    class="fas fa-chevron-down text-gray-400 text-md transition-transform duration-300"
+                  ></i>
+                </button>
+                <div
+                  class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out px-6"
+                >
+                  <p class="pb-6 text-[#777777] leading-relaxed text-[15px]">
+                    There are many variations of passages of lorem ipsum that
+                    available but the majority have alteration in some form by
+                    injected humour. There are many variations of passages.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="faq-item border border-transparent border-b-gray-100 transition-all duration-300"
+              >
+                <button
+                  class="faq-btn w-full flex items-center justify-between py-3 px-3 md:py-6 md:px-6 text-left group"
+                >
+                  <span class="flex items-center gap-4">
+                    <span class="text-[#faa432] font-bold text-lg">05.</span>
+                    <span
+                      class="font-bold text-[#222222] uppercase tracking-tight transition-colors"
+                      >How to Track My Order ?</span
+                    >
+                  </span>
+                  <i
+                    class="fas fa-chevron-down text-gray-400 text-md transition-transform duration-300"
+                  ></i>
+                </button>
+                <div
+                  class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out px-6"
+                >
+                  <p class="pb-6 text-[#777777] leading-relaxed text-[15px]">
+                    There are many variations of passages of lorem ipsum that
+                    available but the majority have alteration in some form by
+                    injected humour. There are many variations of passages.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- NEWS AND QUESTIONS SECTION ENDS HERE  -->
+
+    <!-- ############################################################################# -->
+
+    <!-- FOOTER SECTION STARTS HERE -->
+
+    <footer class="bg-[#0a0a0a] text-white relative overflow-hidden z-10">
+      <div
+        class="absolute -top-1 left-0 w-full h-10 z-11 bg-cover bg-repeat-x bg-bottom pointer-events-none"
+        style="
+          background-image: url(./img/footer_bg_shape.png);
+          background-size: auto 100%;
+        "
+      ></div>
+
+      <!-- footer insta model slide -->
+      <div class="relative z-15 w-full flex justify-center">
+        <div class="w-[85%] lg:w-[85%] mx-auto overflow-hidden">
+          <div
+            id="insta-slider"
+            class="flex transition-transform duration-1000 ease-in-out"
+          >
+            <div
+              class="min-w-[50%] md:min-w-[25%] lg:min-w-[20%] relative group cursor-pointer aspect-square overflow-hidden border-r border-black/10"
+            >
+              <img
+                src="./img/instagram_post01_e129213d-f718-4e47-a5f4-d6ec8f7ab64d.jpg"
+                class="w-full h-full object-cover"
+                onclick="openPreview(0)"
+              />
+              <div
+                class="absolute inset-0 bg-[#0d9b4d]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center pointer-events-none"
+              >
+                <i class="fab fa-instagram text-6xl text-white"></i>
+              </div>
+            </div>
+            <div
+              class="min-w-[50%] md:min-w-[25%] lg:min-w-[20%] relative group cursor-pointer aspect-square overflow-hidden border-r border-black/10"
+            >
+              <img
+                src="./img/instagram_post02_a85b661a-67ea-4a36-ad29-c9e84ee797ae.jpg"
+                class="w-full h-full object-cover"
+                onclick="openPreview(1)"
+              />
+              <div
+                class="absolute inset-0 bg-[#0d9b4d]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center pointer-events-none"
+              >
+                <i class="fab fa-instagram text-6xl text-white"></i>
+              </div>
+            </div>
+            <div
+              class="min-w-[50%] md:min-w-[25%] lg:min-w-[20%] relative group cursor-pointer aspect-square overflow-hidden border-r border-black/10"
+            >
+              <img
+                src="./img/instagram_post03_8902567f-4641-4a0d-8a5d-d9ab44870ead.jpg"
+                class="w-full h-full object-cover"
+                onclick="openPreview(2)"
+              />
+              <div
+                class="absolute inset-0 bg-[#0d9b4d]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center pointer-events-none"
+              >
+                <i class="fab fa-instagram text-6xl text-white"></i>
+              </div>
+            </div>
+            <div
+              class="min-w-[50%] md:min-w-[25%] lg:min-w-[20%] relative group cursor-pointer aspect-square overflow-hidden border-r border-black/10"
+            >
+              <img
+                src="./img/instagram_post04_f36edf63-f2ee-407c-ad8f-24edd6fcf69d.jpg"
+                class="w-full h-full object-cover"
+                onclick="openPreview(3)"
+              />
+              <div
+                class="absolute inset-0 bg-[#0d9b4d]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center pointer-events-none"
+              >
+                <i class="fab fa-instagram text-6xl text-white"></i>
+              </div>
+            </div>
+            <div
+              class="min-w-[50%] md:min-w-[25%] lg:min-w-[20%] relative group cursor-pointer aspect-square overflow-hidden border-r border-black/10"
+            >
+              <img
+                src="./img/instagram_post05_076fdf6c-6ffe-45f7-8388-6900702b3b4b.jpg"
+                class="w-full h-full object-cover"
+                onclick="openPreview(4)"
+              />
+              <div
+                class="absolute inset-0 bg-[#0d9b4d]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center pointer-events-none"
+              >
+                <i class="fab fa-instagram text-6xl text-white"></i>
+              </div>
+            </div>
+            <div
+              class="min-w-[50%] md:min-w-[25%] lg:min-w-[20%] relative group cursor-pointer aspect-square overflow-hidden border-r border-black/10"
+            >
+              <img
+                src="./img/instagram_post06_ec34de05-56ce-4943-96eb-fdbc6f239030.jpg"
+                class="w-full h-full object-cover"
+                onclick="openPreview(5)"
+              />
+              <div
+                class="absolute inset-0 bg-[#0d9b4d]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center pointer-events-none"
+              >
+                <i class="fab fa-instagram text-6xl text-white"></i>
+              </div>
+            </div>
+
+            <div
+              class="min-w-[50%] md:min-w-[25%] lg:min-w-[20%] relative group cursor-pointer aspect-square overflow-hidden border-r border-black/10"
+            >
+              <img
+                src="./img/instagram_post01_e129213d-f718-4e47-a5f4-d6ec8f7ab64d.jpg"
+                class="w-full h-full object-cover"
+                onclick="openPreview(6)"
+              />
+              <div
+                class="absolute inset-0 bg-[#0d9b4d]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center pointer-events-none"
+              >
+                <i class="fab fa-instagram text-6xl text-white"></i>
+              </div>
+            </div>
+            <div
+              class="min-w-[50%] md:min-w-[25%] lg:min-w-[20%] relative group cursor-pointer aspect-square overflow-hidden border-r border-black/10"
+            >
+              <img
+                src="./img/instagram_post02_a85b661a-67ea-4a36-ad29-c9e84ee797ae.jpg"
+                class="w-full h-full object-cover"
+                onclick="openPreview(7)"
+              />
+              <div
+                class="absolute inset-0 bg-[#0d9b4d]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center pointer-events-none"
+              >
+                <i class="fab fa-instagram text-6xl text-white"></i>
+              </div>
+            </div>
+            <div
+              class="min-w-[50%] md:min-w-[25%] lg:min-w-[20%] relative group cursor-pointer aspect-square overflow-hidden border-r border-black/10"
+            >
+              <img
+                src="./img/instagram_post03_8902567f-4641-4a0d-8a5d-d9ab44870ead.jpg"
+                class="w-full h-full object-cover"
+                onclick="openPreview(8)"
+              />
+              <div
+                class="absolute inset-0 bg-[#0d9b4d]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center pointer-events-none"
+              >
+                <i class="fab fa-instagram text-6xl text-white"></i>
+              </div>
+            </div>
+            <div
+              class="min-w-[50%] md:min-w-[25%] lg:min-w-[20%] relative group cursor-pointer aspect-square overflow-hidden border-r border-black/10"
+            >
+              <img
+                src="./img/instagram_post04_f36edf63-f2ee-407c-ad8f-24edd6fcf69d.jpg"
+                class="w-full h-full object-cover"
+                onclick="openPreview(9)"
+              />
+              <div
+                class="absolute inset-0 bg-[#0d9b4d]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center pointer-events-none"
+              >
+                <i class="fab fa-instagram text-6xl text-white"></i>
+              </div>
+            </div>
+            <div
+              class="min-w-[50%] md:min-w-[25%] lg:min-w-[20%] relative group cursor-pointer aspect-square overflow-hidden border-r border-black/10"
+            >
+              <img
+                src="./img/instagram_post05_076fdf6c-6ffe-45f7-8388-6900702b3b4b.jpg"
+                class="w-full h-full object-cover"
+                onclick="openPreview(10)"
+              />
+              <div
+                class="absolute inset-0 bg-[#0d9b4d]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center pointer-events-none"
+              >
+                <i class="fab fa-instagram text-6xl text-white"></i>
+              </div>
+            </div>
+            <div
+              class="min-w-[50%] md:min-w-[25%] lg:min-w-[20%] relative group cursor-pointer aspect-square overflow-hidden border-r border-black/10"
+            >
+              <img
+                src="./img/instagram_post06_ec34de05-56ce-4943-96eb-fdbc6f239030.jpg"
+                class="w-full h-full object-cover"
+                onclick="openPreview(11)"
+              />
+              <div
+                class="absolute inset-0 bg-[#0d9b4d]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center pointer-events-none"
+              >
+                <i class="fab fa-instagram text-6xl text-white"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- model preview code -->
+      <div
+        id="insta-modal"
+        class="fixed inset-0 z-[200] bg-black/95 hidden items-center justify-center p-4 transition-all duration-300"
+      >
+        <div class="relative max-w-2xl w-full flex flex-col items-center">
+          <div
+            class="relative bg-[#111] p-1 shadow-2xl rounded-sm border border-white/5"
+          >
+            <button
+              onclick="closePreview()"
+              class="absolute -top-15 right-0 text-white text-3xl hover:text-[#0d9b4d] transition-colors focus:outline-none p-2 cursor-pointer"
+            >
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <button
+              onclick="changeImage(-1)"
+              class="absolute -left-5 lg:-left-16 top-1/2 -translate-y-1/2 text-white text-4xl lg:text-5xl hover:text-[#0d9b4d] transition-colors z-10 cursor-pointer"
+            >
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <button
+              onclick="changeImage(1)"
+              class="absolute -right-5 lg:-right-16 top-1/2 -translate-y-1/2 text-white text-4xl lg:text-5xl hover:text-[#0d9b4d] transition-colors z-10 cursor-pointer"
+            >
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+            <img
+              id="modal-img"
+              src=""
+              class="max-h-[70vh] md:max-h-[75vh] w-auto block mx-auto"
+            />
+
+            <div
+              class="w-full flex justify-between items-center py-4 px-3 text-white/80 text-[10px] md:text-xs font-bold tracking-widest uppercase"
+            >
+              <span>Instagram Post</span>
+              <span id="modal-counter">1 OF 6</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Main Content -->
+      <div class="container mx-auto px-12 py-24 relative z-10">
+        <img
+          src="./img/footer_shape01_37052e5f-b0c1-4b24-a968-ab1bf6162c54.png"
+          alt=""
+          class="absolute md:-left-10 md:top-[30%] md:rotate-0 right-0 top-1/2 rotate-180 pointer-events-none w-24"
+        />
+        <img
+          src="./img/footer_shape02_6c27ba26-cc9a-421c-ac37-46af9a3a907a.png"
+          alt=""
+          class="absolute md:-right-10 md:top-[30%] right-0 top-1/3 pointer-events-none w-24"
+        />
+
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 md:gap-12 lg:gap-10"
+        >
+          <div class="space-y-6 px-3 py-2">
+            <img src="./img/white_logo.png" alt="Suxnix" class="h-14" />
+            <p class="text-[#777777] leading-relaxed font-bold text-md">
+              Making beauty especially relating complot especial common
+              questions tend to recur through posts or queries standards vary
+              orem donor command tei.
+            </p>
+            <div class="flex gap-4">
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full bg-[#1b1b1b] flex items-center justify-center hover:bg-[#0d9b4d] transition-all"
+                ><i class="fab fa-facebook-f text-sm"></i
+              ></a>
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full bg-[#1b1b1b] flex items-center justify-center hover:bg-[#0d9b4d] transition-all"
+                ><i class="fab fa-twitter text-sm"></i
+              ></a>
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full bg-[#1b1b1b] flex items-center justify-center hover:bg-[#0d9b4d] transition-all"
+                ><i class="fab fa-pinterest-p text-sm"></i
+              ></a>
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full bg-[#1b1b1b] flex items-center justify-center hover:bg-[#0d9b4d] transition-all"
+                ><i class="fab fa-linkedin-in text-sm"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="px-3 py-2">
+            <h4 class="text-xl font-bold mb-8 uppercase tracking-wider">
+              About Us
+            </h4>
+            <ul class="space-y-4 text-[#777777] font-bold">
+              <li>
+                <a href="#" class="hover:text-[#0d9b4d] transition-colors"
+                  >Shop</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#0d9b4d] transition-colors"
+                  >Contact</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#0d9b4d] transition-colors"
+                  >Blogs</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#0d9b4d] transition-colors"
+                  >Product</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="px-3 py-2">
+            <h4 class="text-xl font-bold mb-8 uppercase tracking-wider">
+              Support
+            </h4>
+            <ul class="space-y-4 text-[#777777] font-bold">
+              <li>
+                <a href="#" class="hover:text-[#0d9b4d] transition-colors"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#0d9b4d] transition-colors"
+                  >Blogs</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#0d9b4d] transition-colors"
+                  >Blog Post</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-[#0d9b4d] transition-colors"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="px-3 py-2">
+            <h4 class="text-xl font-bold mb-8 uppercase tracking-wider">
+              Contact Us
+            </h4>
+            <div class="space-y-6 text-[#777777] font-bold">
+              <p>4140 Parker Rd. Allentown, New Mexico 31134</p>
+              <ul class="space-y-4">
+                <li class="flex items-center gap-3">
+                  <i class="fas fa-phone text-[#0d9b4d]"></i>
+                  <span class="text-[#ffffff]">+1 31-6555-0116</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <i class="fas fa-envelope text-[#0d9b4d]"></i>
+                  <span class="text-[#ffffff]">Suxnix@example.com</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <i class="fas fa-globe text-[#0d9b4d]"></i>
+                  <span class="text-[#ffffff]">www.suxnixdomain.com</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright Section code -->
+      <div class="border-t border-[#262626] py-8">
+        <div
+          class="container mx-auto px-10 flex flex-col md:flex-row justify-between items-center gap-6"
+        >
+          <p class="text-[#fffff] font-semibold text-md md:text-lg">
+            Copyright © 2025 Suxnix All Rights Reserved.
+          </p>
+          <img
+            src="./img/card_img_7d7d11a3-0daa-4469-956c-846a4c9b8acf.png"
+            alt="Payment"
+            class="h-6"
+          />
+        </div>
+      </div>
+    </footer>
+
+    <!-- FOOTER SECTION ENDS HERE -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <script src="./src/index.js"></script>
+
+  </body>
+</html>
